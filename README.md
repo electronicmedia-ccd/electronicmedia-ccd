@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- SELF-HOSTED HERO BANNER -->
-<img src="./banner.svg" width="100%" alt="Electronic Media — Corporate Communications, NLC India Limited" />
+<img src="https://raw.githubusercontent.com/electronicmedia-ccd/electronicmedia-ccd/main/banner.svg" width="100%" alt="Electronic Media — Corporate Communications, NLC India Limited" />
 
 <br/><br/>
 
